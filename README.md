@@ -1,8 +1,8 @@
 # Two Bosses, One Bus — a late-to-work excuse in one line
 
-[![License: MIT](https://img.shields.io/github/license/kampungamanah/excuse-late-work-b24)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/kampungamanah/excuse-late-work-b24)](https://github.com/kampungamanah/excuse-late-work-b24/commits)
-[![Repo size](https://img.shields.io/github/repo-size/kampungamanah/excuse-late-work-b24)](https://github.com/kampungamanah/excuse-late-work-b24)
+[![make.fun](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf)
+[![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/kampungamanah/excuse-late-work-b24/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf)
+[![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/kampungamanah/excuse-late-work-b24/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf)
 
 This repository holds a tiny Python program built for the make.fun contest “One Line: The Funniest Excuse for Being Late to Work”. When the grader runs it, the program creates `/output` if that folder is missing and writes exactly one line of UTF-8 text to `/output/entry.txt`. There are no dependencies, no network calls, and no console chatter — the file is the whole performance.
 
